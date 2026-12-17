@@ -26,6 +26,10 @@
   <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
   <a href="https://bsky.app/profile/zod.dev">Bluesky</a>
   <br />
+  <br />
+  <b>English</b>
+  <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+  <a href="https://github.com/colinhacks/zod/blob/main/README.zh.md">简体中文</a>
 </div>
 
 <br/>
